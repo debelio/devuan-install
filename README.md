@@ -11,7 +11,7 @@ Automated installer for Devuan Linux with LUKS2 encryption, BTRFS filesystem, an
 - **UEFI Boot** (GRUB with encryption support)
 - **Performance** (zram swap, optimized mount options)
 - **Snapshot Management** (snapper for root and home, grub-btrfs for bootable snapshots)
-- **Sysvinit** (no systemd — pure Devuan)
+- **Sysvinit** (no systemd - pure Devuan)
 
 ## Prerequisites
 
@@ -91,7 +91,7 @@ snapper -c root rollback <snapshot-number>
 
 ### APT Integration
 
-Snapper on Devuan/Debian ships with apt hooks built in. Pre/post snapshots are created automatically on every apt operation — no additional setup needed.
+Snapper on Devuan/Debian ships with apt hooks built in. Pre/post snapshots are created automatically on every apt operation - no additional setup needed.
 
 ## License
 
